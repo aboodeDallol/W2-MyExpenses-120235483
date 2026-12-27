@@ -1,0 +1,20 @@
+# Gradle and build outputs
+.gradle/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+.kotlin/
+
+# Local Android Studio / IntelliJ files
+*.iml
+.idea/
+local.properties
+
+# Generated Gradle daemon toolchain file (machine-specific)
+gradle/gradle-daemon-jvm.properties
+
+# OS files
+.DS_Store
+Thumbs.db
