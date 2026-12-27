@@ -12,6 +12,10 @@ import java.util.concurrent.Executors;
 @Database(entities = {Category.class, Expense.class}, version = 1, exportSchema = false)
 public abstract class ExpenseDatabase extends RoomDatabase {
 
+    public abstract CategoryDao categoryDao();
+
+    public abstract ExpenseDao expenseDao();
+
     private static volatile ExpenseDatabase INSTANCE;
 
     public static final ExecutorService IO = Executors.newSingleThreadExecutor();
